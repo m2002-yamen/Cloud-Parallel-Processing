@@ -1,0 +1,10 @@
+command:
+  - streamlit
+  - run
+  - app.py
+
+env:
+  - name: SPARK_JOB_ID
+    valueFrom: job
+  - name: STORAGE_VOLUME
+    valueFrom: volume
