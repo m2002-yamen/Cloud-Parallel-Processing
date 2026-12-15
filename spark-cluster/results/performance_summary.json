@@ -1,0 +1,90 @@
+[
+    {
+        "workers": 1,
+        "algorithm": "Linear Regression",
+        "run_1": 29.8994,
+        "run_2": 21.1012,
+        "run_3": 20.4792,
+        "average_time": 23.8266,
+        "speedup": 1.0,
+        "efficiency_percent": 100.0,
+        "average_metric": 5.260673
+    },
+    {
+        "workers": 1,
+        "algorithm": "K-Means",
+        "run_1": 67.2118,
+        "run_2": 61.1353,
+        "run_3": 60.0803,
+        "average_time": 62.8091,
+        "speedup": 1.0,
+        "efficiency_percent": 100.0,
+        "average_metric": 0.696716
+    },
+    {
+        "workers": 2,
+        "algorithm": "Linear Regression",
+        "run_1": 28.2491,
+        "run_2": 15.401,
+        "run_3": 13.2467,
+        "average_time": 18.9656,
+        "speedup": 1.2563,
+        "efficiency_percent": 62.8153,
+        "average_metric": 5.260673
+    },
+    {
+        "workers": 2,
+        "algorithm": "K-Means",
+        "run_1": 42.0907,
+        "run_2": 27.4685,
+        "run_3": 25.6623,
+        "average_time": 31.7405,
+        "speedup": 1.9788,
+        "efficiency_percent": 98.9417,
+        "average_metric": 0.696716
+    },
+    {
+        "workers": 4,
+        "algorithm": "Linear Regression",
+        "run_1": 35.1195,
+        "run_2": 14.9923,
+        "run_3": 13.056,
+        "average_time": 21.0559,
+        "speedup": 1.1316,
+        "efficiency_percent": 28.2896,
+        "average_metric": 5.260673
+    },
+    {
+        "workers": 4,
+        "algorithm": "K-Means",
+        "run_1": 44.0452,
+        "run_2": 30.7843,
+        "run_3": 27.5804,
+        "average_time": 34.1367,
+        "speedup": 1.8399,
+        "efficiency_percent": 45.9983,
+        "average_metric": 0.696716
+    },
+    {
+        "workers": 8,
+        "algorithm": "Linear Regression",
+        "run_1": 43.2055,
+        "run_2": 17.8605,
+        "run_3": 16.4064,
+        "average_time": 25.8242,
+        "speedup": 0.9226,
+        "efficiency_percent": 11.5331,
+        "average_metric": 5.260673
+    },
+    {
+        "workers": 8,
+        "algorithm": "K-Means",
+        "run_1": 57.5856,
+        "run_2": 39.4236,
+        "run_3": 35.1933,
+        "average_time": 44.0675,
+        "speedup": 1.4253,
+        "efficiency_percent": 17.8162,
+        "average_metric": 0.696716
+    }
+]

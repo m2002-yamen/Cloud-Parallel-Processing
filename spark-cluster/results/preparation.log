@@ -1,0 +1,54 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=/tmp
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=/tmp
+26/12/15 10:31:06 INFO SparkContext: Running Spark version 3.5.10
+26/12/15 10:31:06 INFO SparkContext: OS info Linux, 6.8.0-1070-azure, amd64
+26/12/15 10:31:06 INFO SparkContext: Java version 11.0.33
+26/12/15 10:31:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/15 10:31:07 INFO ResourceUtils: ==============================================================
+26/12/15 10:31:07 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/15 10:31:07 INFO ResourceUtils: ==============================================================
+26/12/15 10:31:07 INFO SparkContext: Submitted application: Taxi Data Preparation
+26/12/15 10:31:07 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/15 10:31:07 INFO ResourceProfile: Limiting resource is cpu
+26/12/15 10:31:07 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/15 10:31:07 INFO SecurityManager: Changing view acls to: spark
+26/12/15 10:31:07 INFO SecurityManager: Changing modify acls to: spark
+26/12/15 10:31:07 INFO SecurityManager: Changing view acls groups to:
+26/12/15 10:31:07 INFO SecurityManager: Changing modify acls groups to:
+26/12/15 10:31:07 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/15 10:31:07 INFO Utils: Successfully started service 'sparkDriver' on port 35421.
+26/12/15 10:31:07 INFO SparkEnv: Registering MapOutputTracker
+26/12/15 10:31:07 INFO SparkEnv: Registering BlockManagerMaster
+26/12/15 10:31:07 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/15 10:31:07 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/15 10:31:07 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/15 10:31:07 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-45adc649-f7f3-4afe-8b4d-e9fa09310d16
+26/12/15 10:31:07 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/15 10:31:07 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/15 10:31:07 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/15 10:31:07 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/15 10:31:07 INFO Executor: Starting executor ID driver on host 71cbec9bf188
+26/12/15 10:31:07 INFO Executor: OS info Linux, 6.8.0-1070-azure, amd64
+26/12/15 10:31:07 INFO Executor: Java version 11.0.33
+26/12/15 10:31:07 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/15 10:31:07 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@6474135a for default.
+26/12/15 10:31:07 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 36733.
+26/12/15 10:31:07 INFO NettyBlockTransferService: Server created on 71cbec9bf188:36733
+26/12/15 10:31:07 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/15 10:31:07 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 71cbec9bf188, 36733, None)
+26/12/15 10:31:07 INFO BlockManagerMasterEndpoint: Registering block manager 71cbec9bf188:36733 with 1048.8 MiB RAM, BlockManagerId(driver, 71cbec9bf188, 36733, None)
+26/12/15 10:31:07 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 71cbec9bf188, 36733, None)
+26/12/15 10:31:07 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 71cbec9bf188, 36733, None)
+
+=======================================================
+DATA PREPARATION RESULTS
+=======================================================
+Spark Version: 3.5.10
+Original Rows: 2964624
+Original Columns: 19
+Cleaned Rows: 2723770
+Prepared Rows: 2721779
+Prepared Columns: 22
+Total Removed Rows: 242845
+Dataset prepared successfully!
+=======================================================

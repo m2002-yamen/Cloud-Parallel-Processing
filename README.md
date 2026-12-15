@@ -364,3 +364,107 @@ application.
 Course: Cloud and Distributed Systems
 
 Project: Cloud Parallel Data Processing
+---
+
+## Distributed Spark Performance Evaluation
+
+The project includes an additional distributed performance
+evaluation using Apache Spark Standalone and Docker Compose
+inside GitHub Codespaces.
+
+### Cloud Environment
+
+- Platform: GitHub Codespaces
+- CPU: 4 vCPUs
+- RAM: 16 GB
+- Apache Spark: 3.5.10
+- Cluster configurations: 1, 2, 4, and 8 workers
+- Executor cores: 1 per worker
+- Executor memory: 768 MB
+- Driver memory: 2 GB
+
+### Dataset
+
+NYC Yellow Taxi Trip Records - January 2024.
+
+- Original records: 2,964,624
+- Cleaned records: 2,723,770
+- Prepared records: 2,721,779
+- Prepared columns: 22
+- Removed records: 242,845
+
+### Benchmark Methodology
+
+Two machine learning algorithms were evaluated:
+
+- Linear Regression
+- K-Means Clustering
+
+Each algorithm was executed three times for each worker
+configuration, producing 24 actual benchmark measurements.
+
+Speedup = Baseline Time / Parallel Execution Time
+
+Efficiency (%) = (Speedup / Number of Workers) * 100
+
+### Performance Results
+
+| Workers | Algorithm | Average Time (s) | Speedup | Efficiency |
+|---|---|---:|---:|---:|
+| 1 | Linear Regression | 23.8266 | 1.0000 | 100.00% |
+| 1 | K-Means | 62.8091 | 1.0000 | 100.00% |
+| 2 | Linear Regression | 18.9656 | 1.2563 | 62.82% |
+| 2 | K-Means | 31.7405 | 1.9788 | 98.94% |
+| 4 | Linear Regression | 21.0559 | 1.1316 | 28.29% |
+| 4 | K-Means | 34.1367 | 1.8399 | 46.00% |
+| 8 | Linear Regression | 25.8242 | 0.9226 | 11.53% |
+| 8 | K-Means | 44.0675 | 1.4253 | 17.82% |
+
+### Performance Visualizations
+
+#### Average Execution Time
+
+![Execution Time](spark-cluster/results/charts/execution_time.png)
+
+#### Speedup
+
+![Speedup](spark-cluster/results/charts/speedup.png)
+
+#### Parallel Efficiency
+
+![Efficiency](spark-cluster/results/charts/efficiency.png)
+
+### Results and Limitations
+
+The two-worker configuration achieved the lowest average
+execution time for both algorithms.
+
+K-Means achieved a speedup of 1.9788 and an efficiency
+of 98.94% with two workers.
+
+All workers operated as separate Docker containers within
+a single cloud machine containing four vCPUs. Therefore,
+increasing the number of logical workers does not increase
+the available physical computing resources.
+
+Resource contention, scheduling overhead, and communication
+costs may explain the reduced efficiency at higher worker
+counts.
+
+The first run also includes potential JVM and Spark
+warm-up overhead.
+
+All reported measurements were collected from actual
+Spark executions.
+
+### Benchmark Files
+
+- [Docker Compose](spark-cluster/compose.yaml)
+- [Dockerfile](spark-cluster/Dockerfile)
+- [Data Preparation](spark-cluster/prepare_data.py)
+- [Performance Benchmark](spark-cluster/benchmark.py)
+- [Results Analysis](spark-cluster/analyze_results.py)
+- [Chart Generation](spark-cluster/generate_charts.py)
+- [Raw Benchmark Results](spark-cluster/results/raw_results.csv)
+- [Performance Summary CSV](spark-cluster/results/performance_summary.csv)
+- [Performance Summary JSON](spark-cluster/results/performance_summary.json)

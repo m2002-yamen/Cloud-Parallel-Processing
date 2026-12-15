@@ -1,0 +1,110 @@
+26/12/15 11:15:22 INFO SparkContext: Running Spark version 3.5.10
+26/12/15 11:15:22 INFO SparkContext: OS info Linux, 6.8.0-1070-azure, amd64
+26/12/15 11:15:22 INFO SparkContext: Java version 11.0.33
+26/12/15 11:15:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/15 11:15:22 INFO ResourceUtils: ==============================================================
+26/12/15 11:15:22 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/15 11:15:22 INFO ResourceUtils: ==============================================================
+26/12/15 11:15:22 INFO SparkContext: Submitted application: Spark Benchmark - 4 Workers
+26/12/15 11:15:22 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 768, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/15 11:15:22 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/15 11:15:22 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/15 11:15:22 INFO SecurityManager: Changing view acls to: spark
+26/12/15 11:15:22 INFO SecurityManager: Changing modify acls to: spark
+26/12/15 11:15:22 INFO SecurityManager: Changing view acls groups to:
+26/12/15 11:15:22 INFO SecurityManager: Changing modify acls groups to:
+26/12/15 11:15:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/15 11:15:22 INFO Utils: Successfully started service 'sparkDriver' on port 42217.
+26/12/15 11:15:22 INFO SparkEnv: Registering MapOutputTracker
+26/12/15 11:15:22 INFO SparkEnv: Registering BlockManagerMaster
+26/12/15 11:15:22 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/15 11:15:22 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/15 11:15:22 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/15 11:15:22 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-d7b95300-05fe-447e-9285-24c6b8e44a85
+26/12/15 11:15:22 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/15 11:15:22 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/15 11:15:23 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/15 11:15:23 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.2:7077 after 26 ms (0 ms spent in bootstraps)
+26/12/15 11:15:23 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261215111523-0000
+26/12/15 11:15:23 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43045.
+26/12/15 11:15:23 INFO NettyBlockTransferService: Server created on spark-master 0.0.0.0:43045
+26/12/15 11:15:23 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/15 11:15:23 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 43045, None)
+26/12/15 11:15:23 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:43045 with 1048.8 MiB RAM, BlockManagerId(driver, spark-master, 43045, None)
+26/12/15 11:15:23 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261215111523-0000/0 on worker-20261215111517-172.18.0.4-37763 (172.18.0.4:37763) with 1 core(s)
+26/12/15 11:15:23 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 43045, None)
+26/12/15 11:15:23 INFO StandaloneSchedulerBackend: Granted executor ID app-20261215111523-0000/0 on hostPort 172.18.0.4:37763 with 1 core(s), 768.0 MiB RAM
+26/12/15 11:15:23 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261215111523-0000/1 on worker-20261215111517-172.18.0.3-35517 (172.18.0.3:35517) with 1 core(s)
+26/12/15 11:15:23 INFO StandaloneSchedulerBackend: Granted executor ID app-20261215111523-0000/1 on hostPort 172.18.0.3:35517 with 1 core(s), 768.0 MiB RAM
+26/12/15 11:15:23 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261215111523-0000/2 on worker-20261215111517-172.18.0.5-45329 (172.18.0.5:45329) with 1 core(s)
+26/12/15 11:15:23 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 43045, None)
+26/12/15 11:15:23 INFO StandaloneSchedulerBackend: Granted executor ID app-20261215111523-0000/2 on hostPort 172.18.0.5:45329 with 1 core(s), 768.0 MiB RAM
+26/12/15 11:15:23 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261215111523-0000/3 on worker-20261215111518-172.18.0.6-38005 (172.18.0.6:38005) with 1 core(s)
+26/12/15 11:15:23 INFO StandaloneSchedulerBackend: Granted executor ID app-20261215111523-0000/3 on hostPort 172.18.0.6:38005 with 1 core(s), 768.0 MiB RAM
+26/12/15 11:15:24 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261215111523-0000/1 is now RUNNING
+26/12/15 11:15:24 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261215111523-0000/2 is now RUNNING
+26/12/15 11:15:24 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261215111523-0000/0 is now RUNNING
+26/12/15 11:15:24 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261215111523-0000/3 is now RUNNING
+26/12/15 11:15:24 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+Verified Active Executors: 4
+============================================================
+SPARK PERFORMANCE BENCHMARK
+Spark Version: 3.5.10
+Workers: 4
+Total Rows: 2721779
+Total Columns: 22
+============================================================
+Verified Active Executors: 4
+Starting Linear Regression - Run 1
+26/12/15 11:15:45 WARN Instrumentation: [ea0d9096] regParam is zero, which might cause numerical instability and overfitting.
+26/12/15 11:16:02 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/12/15 11:16:02 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.lapack.JNILAPACK
+Verified Active Executors: 4
+Linear Regression | Workers: 4 | Run: 1 | Time: 35.1195s | Metric: 5.260673
+RESULT_JSON: {"workers": 4, "algorithm": "Linear Regression", "run": 1, "execution_time": 35.11953081499996, "metric_value": 5.260673305957107}
+Verified Active Executors: 4
+Starting K-Means - Run 1
+Verified Active Executors: 4
+K-Means | Workers: 4 | Run: 1 | Time: 44.0452s | Metric: 0.696716
+RESULT_JSON: {"workers": 4, "algorithm": "K-Means", "run": 1, "execution_time": 44.045249711, "metric_value": 0.6967162023166796}
+Verified Active Executors: 4
+Starting Linear Regression - Run 2
+26/12/15 11:17:03 WARN Instrumentation: [224028cc] regParam is zero, which might cause numerical instability and overfitting.
+Verified Active Executors: 4
+Linear Regression | Workers: 4 | Run: 2 | Time: 14.9923s | Metric: 5.260673
+RESULT_JSON: {"workers": 4, "algorithm": "Linear Regression", "run": 2, "execution_time": 14.992299601000013, "metric_value": 5.260673305957107}
+Verified Active Executors: 4
+Starting K-Means - Run 2
+Verified Active Executors: 4
+K-Means | Workers: 4 | Run: 2 | Time: 30.7843s | Metric: 0.696716
+RESULT_JSON: {"workers": 4, "algorithm": "K-Means", "run": 2, "execution_time": 30.78433590899931, "metric_value": 0.6967162023166796}
+Verified Active Executors: 4
+Starting Linear Regression - Run 3
+26/12/15 11:17:48 WARN Instrumentation: [30e49f92] regParam is zero, which might cause numerical instability and overfitting.
+Verified Active Executors: 4
+Linear Regression | Workers: 4 | Run: 3 | Time: 13.0560s | Metric: 5.260673
+RESULT_JSON: {"workers": 4, "algorithm": "Linear Regression", "run": 3, "execution_time": 13.055978354999752, "metric_value": 5.260673305957107}
+Verified Active Executors: 4
+Starting K-Means - Run 3
+Verified Active Executors: 4
+K-Means | Workers: 4 | Run: 3 | Time: 27.5804s | Metric: 0.696716
+RESULT_JSON: {"workers": 4, "algorithm": "K-Means", "run": 3, "execution_time": 27.580439464999472, "metric_value": 0.6967162023166796}
+
+============================================================
+FINAL BENCHMARK RESULTS
+============================================================
+Algorithm: Linear Regression
+Workers: 4
+Run 1: 35.1195 seconds
+Run 2: 14.9923 seconds
+Run 3: 13.0560 seconds
+Average Time: 21.0559 seconds
+------------------------------------------------------------
+Algorithm: K-Means
+Workers: 4
+Run 1: 44.0452 seconds
+Run 2: 30.7843 seconds
+Run 3: 27.5804 seconds
+Average Time: 34.1367 seconds
+------------------------------------------------------------
+All benchmark tests completed successfully!

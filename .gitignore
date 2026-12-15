@@ -7,3 +7,6 @@ __pycache__/
 .databrickscfg
 .streamlit/secrets.toml
 *.parquet
+
+# Spark benchmark datasets
+/spark-cluster/data/

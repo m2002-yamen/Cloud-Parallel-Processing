@@ -1,0 +1,47 @@
+services:
+  spark-master:
+    image: spark-benchmark:3.5.10
+    container_name: spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.master.Master
+      - --host
+      - spark-master
+      - --port
+      - "7077"
+      - --webui-port
+      - "8080"
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      SPARK_DAEMON_MEMORY: 512m
+      HOME: /tmp
+    volumes:
+      - ./data:/workspace/data:ro
+      - ./:/workspace
+    networks:
+      - spark-network
+
+  spark-worker:
+    image: spark-benchmark:3.5.10
+    depends_on:
+      - spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - --cores
+      - "1"
+      - --memory
+      - "1g"
+      - spark://spark-master:7077
+    environment:
+      SPARK_DAEMON_MEMORY: 256m
+      HOME: /tmp
+    volumes:
+      - ./data:/workspace/data:ro
+    networks:
+      - spark-network
+
+networks:
+  spark-network:
+    driver: bridge
